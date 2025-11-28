@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.services {
+  padding: 40px 20px;
+  background: #1c6abf;
+  text-align: center;
+  color: white;
+}
+
+.services h2 {
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+.services-box {
+  background: #fff;
+  padding: 40px 20px;
+  border-radius: 0 0 10px 10px;
+}
+
+.services-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+.services-card {
+  text-align: center;
+  color: #333;
+}
+
+.services-icon {
+  width: 90px;
+  height: 90px;
+  background: #ff6f6f;
+  color: white;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 36px;
+}
+
+.services-text p {
+  color: black;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .services-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .services-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+.numbers-section {
+  padding: 40px 20px;
+  background: #fff;
+}
+
+.numbers-container {
+  display: flex;
+  justify-content: center;
+}
+
+.numbers-grid {
+  display: grid;
+  width: 630px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.numbers-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: dodgerblue;
+  color: white;
+  height: 150px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+@media (max-width: 900px) {
+  .numbers-grid {
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .numbers-grid {
+    grid-template-columns: 1fr;
+  }
+}
